@@ -2,10 +2,11 @@ import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/Skills";
-import Projects from "./components/Projects";
+// import Projects from "./components/Projects";
 import Experience from "./components/Experience";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import FeaturedWork from "./components/FeaturedWork";
 
 function App() {
   return (
@@ -15,8 +16,9 @@ function App() {
       <Hero />
       <About />
       <Skills />
-      <Projects />
+      {/*<Projects />*/}
       <Experience />
+      <FeaturedWork />
       <Contact />
       <Footer />
     </div>

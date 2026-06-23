@@ -1,4 +1,4 @@
-import profile from "../assets/profile.png";
+import profile from "../assets/_.jpeg";
 import { portfolio } from "../data/portfolio";
 import { FaGithub, FaLinkedin } from "react-icons/fa";
 
@@ -12,7 +12,7 @@ function Hero() {
           <img
             src={profile}
             alt="Abhiram M"
-            className="w-72 h-72 rounded-full object-cover border-4 border-blue-500 shadow-lg shadow-blue-500/20"
+            className="w-92 h-92 rounded-full object-cover border-3 border-blue-500 shadow-lg shadow-blue-500/20"
           />
         </div>
 
